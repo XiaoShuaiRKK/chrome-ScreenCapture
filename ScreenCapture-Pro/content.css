@@ -1,0 +1,30 @@
+/* ============================================================
+   content.css — Screen Capture Pro 内容脚本样式
+   ============================================================ */
+
+/* 标注编辑器动画 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -45%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* 确保插件注入的元素在最上层 */
+.scp-editor-container {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+/* 标注编辑器中的按钮悬停效果 */
+.scp-editor-container button:hover {
+  opacity: 0.85;
+}
+
+/* 防止页面元素干扰截图/标注交互 */
+.scp-editor-container * {
+  user-select: none;
+}
